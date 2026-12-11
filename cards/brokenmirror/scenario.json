@@ -1,0 +1,331 @@
+{
+ "card": "brokenmirror",
+ "name_pt": "Espelho Partido",
+ "name_en": "Broken Mirror",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "played",
+   "title": "Played",
+   "when": "the mirror rises, pairs pass through it, it shatters.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "three pairs including the a1-h8 corners",
+     "view": "player",
+     "fen_before": "7r/1p5p/7k/4n3/3N4/8/3K2P1/R7 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays Broken Mirror: a1-h8, d4-e5, g2-b7.",
+      "choices": {},
+      "ops": [
+       "mirror"
+      ]
+     },
+     "moved": [
+      [
+       "a1",
+       "h8",
+       "white rook"
+      ],
+      [
+       "h8",
+       "a1",
+       "black rook"
+      ],
+      [
+       "d4",
+       "e5",
+       "white knight"
+      ],
+      [
+       "e5",
+       "d4",
+       "black knight"
+      ],
+      [
+       "g2",
+       "b7",
+       "white pawn"
+      ],
+      [
+       "b7",
+       "g2",
+       "black pawn"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "7R/1P5p/7k/4N3/3n4/8/3K2p1/r7 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "d2",
+       "black": "h6"
+      },
+      "after": {
+       "white": "d2",
+       "black": "h6"
+      }
+     },
+     "focus_squares": [
+      "a1",
+      "b7",
+      "d4",
+      "e5",
+      "g2",
+      "h8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "three pairs, the black king next to c7",
+     "view": "player",
+     "fen_before": "8/2p4p/3k4/5b2/2B5/8/P4P2/7K w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays Broken Mirror: c4-f5, f2-c7, a2-h7.",
+      "choices": {},
+      "ops": [
+       "mirror"
+      ]
+     },
+     "moved": [
+      [
+       "c4",
+       "f5",
+       "white bishop"
+      ],
+      [
+       "f5",
+       "c4",
+       "black bishop"
+      ],
+      [
+       "a2",
+       "h7",
+       "white pawn"
+      ],
+      [
+       "h7",
+       "a2",
+       "black pawn"
+      ],
+      [
+       "f2",
+       "c7",
+       "white pawn"
+      ],
+      [
+       "c7",
+       "f2",
+       "black pawn"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/2P4P/3k4/5B2/2b5/8/p4p2/7K b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "h1",
+       "black": "d6"
+      },
+      "after": {
+       "white": "h1",
+       "black": "d6"
+      }
+     },
+     "focus_squares": [
+      "a2",
+      "c4",
+      "c7",
+      "f2",
+      "f5",
+      "h7"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "rival",
+   "title": "Rival view",
+   "when": "the same from the rival's side.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "replay of played P1",
+     "view": "rival",
+     "fen_before": "7r/1p5p/7k/4n3/3N4/8/3K2P1/R7 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays Broken Mirror: a1-h8, d4-e5, g2-b7.",
+      "choices": {},
+      "ops": [
+       "mirror"
+      ]
+     },
+     "moved": [
+      [
+       "a1",
+       "h8",
+       "white rook"
+      ],
+      [
+       "h8",
+       "a1",
+       "black rook"
+      ],
+      [
+       "d4",
+       "e5",
+       "white knight"
+      ],
+      [
+       "e5",
+       "d4",
+       "black knight"
+      ],
+      [
+       "g2",
+       "b7",
+       "white pawn"
+      ],
+      [
+       "b7",
+       "g2",
+       "black pawn"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "7R/1P5p/7k/4N3/3n4/8/3K2p1/r7 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "d2",
+       "black": "h6"
+      },
+      "after": {
+       "white": "d2",
+       "black": "h6"
+      }
+     },
+     "focus_squares": [
+      "a1",
+      "b7",
+      "d4",
+      "e5",
+      "g2",
+      "h8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "replay of played P2",
+     "view": "rival",
+     "fen_before": "8/2p4p/3k4/5b2/2B5/8/P4P2/7K w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays Broken Mirror: c4-f5, f2-c7, a2-h7.",
+      "choices": {},
+      "ops": [
+       "mirror"
+      ]
+     },
+     "moved": [
+      [
+       "c4",
+       "f5",
+       "white bishop"
+      ],
+      [
+       "f5",
+       "c4",
+       "black bishop"
+      ],
+      [
+       "a2",
+       "h7",
+       "white pawn"
+      ],
+      [
+       "h7",
+       "a2",
+       "black pawn"
+      ],
+      [
+       "f2",
+       "c7",
+       "white pawn"
+      ],
+      [
+       "c7",
+       "f2",
+       "black pawn"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/2P4P/3k4/5B2/2b5/8/p4p2/7K b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "h1",
+       "black": "d6"
+      },
+      "after": {
+       "white": "h1",
+       "black": "d6"
+      }
+     },
+     "focus_squares": [
+      "a2",
+      "c4",
+      "c7",
+      "f2",
+      "f5",
+      "h7"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "played",
+   "use": "replay"
+  }
+ ]
+}

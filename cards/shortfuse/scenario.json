@@ -1,0 +1,435 @@
+{
+ "card": "shortfuse",
+ "name_pt": "Pavio Curto",
+ "name_en": "Short Fuse",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "explodes",
+   "title": "Explodes",
+   "when": "the fuse reaches the pawn.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "a3 pawn on the edge; the b4 queen survives",
+     "view": "player",
+     "fen_before": "6k1/6pp/8/8/1q6/Pn6/PB4PP/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "The a3 pawn explodes.",
+      "choices": {},
+      "ops": [
+       "xa3",
+       "xa2",
+       "xb2",
+       "xb3"
+      ]
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [
+      [
+       "a3",
+       "white pawn",
+       "leaves the board"
+      ],
+      [
+       "a2",
+       "white pawn",
+       "leaves the board"
+      ],
+      [
+       "b2",
+       "white bishop",
+       "leaves the board"
+      ],
+      [
+       "b3",
+       "black knight",
+       "leaves the board"
+      ]
+     ],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/8/8/1q6/8/6PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a2",
+      "a3",
+      "b2",
+      "b3"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "f6 pawn next to the black king, which survives with the queen",
+     "view": "player",
+     "fen_before": "8/5k1p/4nPp1/4P1q1/8/8/6PP/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "The f6 pawn explodes.",
+      "choices": {},
+      "ops": [
+       "xf6",
+       "xe5",
+       "xe6",
+       "xg6"
+      ]
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [
+      [
+       "f6",
+       "white pawn",
+       "leaves the board"
+      ],
+      [
+       "e5",
+       "white pawn",
+       "leaves the board"
+      ],
+      [
+       "e6",
+       "black knight",
+       "leaves the board"
+      ],
+      [
+       "g6",
+       "black pawn",
+       "leaves the board"
+      ]
+     ],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/5k1p/8/6q1/8/8/6PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "f7"
+      },
+      "after": {
+       "white": "g1",
+       "black": "f7"
+      }
+     },
+     "focus_squares": [
+      "e5",
+      "e6",
+      "f6",
+      "g6"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "equipped",
+   "title": "Lit",
+   "when": "the fuse is lit on the pawn.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of explodes P1 (before it), unchanged",
+     "view": "player",
+     "fen_before": "6k1/6pp/8/8/1q6/Pn6/PB4PP/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the fuse is lit on the pawn.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/8/8/1q6/Pn6/PB4PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a2",
+      "a3",
+      "b2",
+      "b3"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of explodes P2 (before it), unchanged",
+     "view": "player",
+     "fen_before": "8/5k1p/4nPp1/4P1q1/8/8/6PP/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the fuse is lit on the pawn.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/5k1p/4nPp1/4P1q1/8/8/6PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "f7"
+      },
+      "after": {
+       "white": "g1",
+       "black": "f7"
+      }
+     },
+     "focus_squares": [
+      "e5",
+      "e6",
+      "f6",
+      "g6"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "explodes",
+   "use": "before"
+  },
+  {
+   "key": "tick",
+   "title": "Tick",
+   "when": "each of your turns, the fuse burns shorter.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of explodes P1 (before it), unchanged",
+     "view": "player",
+     "fen_before": "6k1/6pp/8/8/1q6/Pn6/PB4PP/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "each of your turns, the fuse burns shorter.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/8/8/1q6/Pn6/PB4PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a2",
+      "a3",
+      "b2",
+      "b3"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of explodes P2 (before it), unchanged",
+     "view": "player",
+     "fen_before": "8/5k1p/4nPp1/4P1q1/8/8/6PP/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "each of your turns, the fuse burns shorter.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/5k1p/4nPp1/4P1q1/8/8/6PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "f7"
+      },
+      "after": {
+       "white": "g1",
+       "black": "f7"
+      }
+     },
+     "focus_squares": [
+      "e5",
+      "e6",
+      "f6",
+      "g6"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "explodes",
+   "use": "before"
+  },
+  {
+   "key": "fizzles",
+   "title": "Fizzles",
+   "when": "the pawn is captured before the end: the fuse goes out.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "Nb5xa3",
+     "view": "player",
+     "fen_before": "6k1/6p1/8/1n6/8/P7/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Nxa3; the fuse dies.",
+      "choices": {},
+      "ops": [
+       "b5-a3"
+      ]
+     },
+     "moved": [
+      [
+       "b5",
+       "a3",
+       "black knight"
+      ]
+     ],
+     "captured": [
+      [
+       "a3",
+       "white pawn"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/8/8/n7/6P1/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a3",
+      "b5"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "e7xf6 beside the black king",
+     "view": "player",
+     "fen_before": "4k3/4p1p1/5P2/8/8/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black exf6; the fuse dies.",
+      "choices": {},
+      "ops": [
+       "e7-f6"
+      ]
+     },
+     "moved": [
+      [
+       "e7",
+       "f6",
+       "black pawn"
+      ]
+     ],
+     "captured": [
+      [
+       "f6",
+       "white pawn"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "4k3/6p1/5p2/8/8/8/6P1/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "e8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "e8"
+      }
+     },
+     "focus_squares": [
+      "e7",
+      "f6"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  }
+ ]
+}

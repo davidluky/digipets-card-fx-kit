@@ -1,0 +1,292 @@
+{
+ "card": "guarddog",
+ "name_pt": "Cão Bravo",
+ "name_en": "Guard Dog",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "captured",
+   "title": "Captured",
+   "when": "the guarded piece is captured; the dog runs off.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "Ra8xa4 on the edge",
+     "view": "player",
+     "fen_before": "r5k1/6p1/8/8/N7/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Rxa4.",
+      "choices": {},
+      "ops": [
+       "a8-a4"
+      ]
+     },
+     "moved": [
+      [
+       "a8",
+       "a4",
+       "black rook"
+      ]
+     ],
+     "captured": [
+      [
+       "a4",
+       "white knight"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/8/r7/8/6P1/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a4",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "Qf6xf3+ beside the white king",
+     "view": "player",
+     "fen_before": "6k1/6p1/5q2/8/8/5BP1/6KP/8 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Qxf3+.",
+      "choices": {},
+      "ops": [
+       "f6-f3"
+      ]
+     },
+     "moved": [
+      [
+       "f6",
+       "f3",
+       "black queen"
+      ]
+     ],
+     "captured": [
+      [
+       "f3",
+       "white bishop"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/8/8/5qP1/6KP/8 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g2",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g2",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "f3",
+      "f6"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": true
+    }
+   ]
+  },
+  {
+   "key": "equipped",
+   "title": "Equipped",
+   "when": "the dog arrives by the piece.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of captured P1 (before it), unchanged",
+     "view": "player",
+     "fen_before": "r5k1/6p1/8/8/N7/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the dog arrives by the piece.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "r5k1/6p1/8/8/N7/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a4",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of captured P2 (before it), unchanged",
+     "view": "player",
+     "fen_before": "6k1/6p1/5q2/8/8/5BP1/6KP/8 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the dog arrives by the piece.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/5q2/8/8/5BP1/6KP/8 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g2",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g2",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "f3",
+      "f6"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "captured",
+   "use": "before"
+  },
+  {
+   "key": "warned",
+   "title": "Warning (rival view)",
+   "when": "the rival looks at a square next to the guarded piece: the dog growls.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of captured P1 (before it), unchanged",
+     "view": "rival",
+     "fen_before": "r5k1/6p1/8/8/N7/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the rival looks at a square next to the guarded piece: the dog growls.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "r5k1/6p1/8/8/N7/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a4",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of captured P2 (before it), unchanged",
+     "view": "rival",
+     "fen_before": "6k1/6p1/5q2/8/8/5BP1/6KP/8 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the rival looks at a square next to the guarded piece: the dog growls.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/5q2/8/8/5BP1/6KP/8 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g2",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g2",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "f3",
+      "f6"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "captured",
+   "use": "before"
+  }
+ ]
+}

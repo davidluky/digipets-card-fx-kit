@@ -1,0 +1,233 @@
+{
+ "card": "headbutt",
+ "name_pt": "Cabeçada",
+ "name_en": "Headbutt",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "played",
+   "title": "Played",
+   "when": "the pawn butts the piece in front of it.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "a5 pawn butts the a6 knight (edge)",
+     "view": "player",
+     "fen_before": "6k1/6p1/n7/P7/8/8/6P1/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White a5xa6 by headbutt.",
+      "choices": {},
+      "ops": [
+       "a5-a6"
+      ]
+     },
+     "moved": [
+      [
+       "a5",
+       "a6",
+       "white pawn"
+      ]
+     ],
+     "captured": [
+      [
+       "a6",
+       "black knight"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/P7/8/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a5",
+      "a6"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "f6 pawn butts the f7 knight in front of the black king",
+     "view": "player",
+     "fen_before": "5k2/p4n2/5P2/8/8/8/7P/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White f6xf7 by headbutt.",
+      "choices": {},
+      "ops": [
+       "f6-f7"
+      ]
+     },
+     "moved": [
+      [
+       "f6",
+       "f7",
+       "white pawn"
+      ]
+     ],
+     "captured": [
+      [
+       "f7",
+       "black knight"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "5k2/p4P2/8/8/8/8/7P/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "f8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "f8"
+      }
+     },
+     "focus_squares": [
+      "f6",
+      "f7"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "rival",
+   "title": "Rival view",
+   "when": "the headbutt from the rival's side.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "replay of played P1",
+     "view": "rival",
+     "fen_before": "6k1/6p1/n7/P7/8/8/6P1/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White a5xa6 by headbutt.",
+      "choices": {},
+      "ops": [
+       "a5-a6"
+      ]
+     },
+     "moved": [
+      [
+       "a5",
+       "a6",
+       "white pawn"
+      ]
+     ],
+     "captured": [
+      [
+       "a6",
+       "black knight"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/P7/8/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a5",
+      "a6"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "replay of played P2",
+     "view": "rival",
+     "fen_before": "5k2/p4n2/5P2/8/8/8/7P/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White f6xf7 by headbutt.",
+      "choices": {},
+      "ops": [
+       "f6-f7"
+      ]
+     },
+     "moved": [
+      [
+       "f6",
+       "f7",
+       "white pawn"
+      ]
+     ],
+     "captured": [
+      [
+       "f7",
+       "black knight"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "5k2/p4P2/8/8/8/8/7P/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "f8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "f8"
+      }
+     },
+     "focus_squares": [
+      "f6",
+      "f7"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "played",
+   "use": "replay"
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "card": "smoke",
+ "name_pt": "Granada de Fumaça",
+ "name_en": "Smoke Grenade",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "thrown",
+   "title": "Thrown",
+   "when": "one of your pieces lobs the grenade into his half and the smoke rolls out.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "smoke over ranks 5-8; a knight hidden on h6 (edge)",
+     "view": "player",
+     "fen_before": "1k5r/1p6/7N/8/8/8/6P1/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White throws the smoke grenade.",
+      "choices": {},
+      "ops": []
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "1k5r/1p6/7N/8/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "b8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "b8"
+      }
+     },
+     "focus_squares": [
+      "h6"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "smoke over ranks 5-8; a knight hidden on g6 by the black king",
+     "view": "player",
+     "fen_before": "6k1/5b1p/6N1/8/8/8/6P1/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White throws the smoke grenade.",
+      "choices": {},
+      "ops": []
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/5b1p/6N1/8/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "g6"
+     ],
+     "tags": [],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "fog",
+   "title": "Smoke (rival view)",
+   "when": "the rival plays in the smoke.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of thrown P1 (after it), unchanged",
+     "view": "rival",
+     "fen_before": "1k5r/1p6/7N/8/8/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the rival plays in the smoke.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "1k5r/1p6/7N/8/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "b8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "b8"
+      }
+     },
+     "focus_squares": [
+      "h6"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of thrown P2 (after it), unchanged",
+     "view": "rival",
+     "fen_before": "6k1/5b1p/6N1/8/8/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the rival plays in the smoke.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/5b1p/6N1/8/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "g6"
+     ],
+     "tags": [],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "thrown",
+   "use": "after"
+  },
+  {
+   "key": "bump",
+   "title": "Bump",
+   "when": "his piece runs into a hidden piece: it is lost and the smoke clears.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "Rh8 runs down the h-file into the hidden h6 knight",
+     "view": "player",
+     "fen_before": "1k5r/1p6/7N/8/8/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black tries Rh8-h1; it touches h6 and is lost.",
+      "choices": {},
+      "ops": [
+       "xh8"
+      ]
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [
+      [
+       "h8",
+       "black rook",
+       "leaves the board"
+      ]
+     ],
+     "placed": [],
+     "changed": [],
+     "fen_after": "1k6/1p6/7N/8/8/8/6P1/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "b8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "b8"
+      }
+     },
+     "focus_squares": [
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "Bf7-g6 lands on the hidden knight beside the black king",
+     "view": "player",
+     "fen_before": "6k1/5b1p/6N1/8/8/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black tries Bf7xg6 unseen; the bishop is lost.",
+      "choices": {},
+      "ops": [
+       "xf7"
+      ]
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [
+      [
+       "f7",
+       "black bishop",
+       "leaves the board"
+      ]
+     ],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/7p/6N1/8/8/8/6P1/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "f7",
+      "g6"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "clears",
+   "title": "Clears",
+   "when": "the turns run out and the smoke lifts.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of thrown P1 (after it), unchanged",
+     "view": "player",
+     "fen_before": "1k5r/1p6/7N/8/8/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the turns run out and the smoke lifts.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "1k5r/1p6/7N/8/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "b8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "b8"
+      }
+     },
+     "focus_squares": [
+      "h6"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of thrown P2 (after it), unchanged",
+     "view": "player",
+     "fen_before": "6k1/5b1p/6N1/8/8/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the turns run out and the smoke lifts.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/5b1p/6N1/8/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "g6"
+     ],
+     "tags": [],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "thrown",
+   "use": "after"
+  }
+ ]
+}

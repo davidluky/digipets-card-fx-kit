@@ -1,0 +1,26 @@
+name: card_fx_workbench
+description: A chess board on which one card effect plays by itself and is captured to video.
+publish_to: none
+version: 0.1.0
+
+# The game is built with Flutter 3.32.0 (Dart 3.8.0). Use the same version.
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/pieces/
+    - assets/sounds/
+    - assets/examples/carousel/
+    # Add your card's sprite folder here: - assets/fx/<id>/
+    # (assets/fx/ is generated from cards/<id>/art/ by tool/sync_art.dart; do not commit it)

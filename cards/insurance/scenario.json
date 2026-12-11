@@ -1,0 +1,316 @@
+{
+ "card": "insurance",
+ "name_pt": "Seguro",
+ "name_en": "Insurance",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "triggered",
+   "title": "Pays out",
+   "when": "your piece is captured; two cards come.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "Ra8xa1 takes the rook in the corner",
+     "view": "player",
+     "fen_before": "r5k1/6pp/8/8/8/8/5PPP/R4BK1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Rxa1: White draws 2.",
+      "choices": {},
+      "ops": [
+       "a8-a1"
+      ]
+     },
+     "moved": [
+      [
+       "a8",
+       "a1",
+       "black rook"
+      ]
+     ],
+     "captured": [
+      [
+       "a1",
+       "white rook"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/8/8/8/8/5PPP/r4BK1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a1",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "Bb4xd2+ takes the knight beside the king",
+     "view": "player",
+     "fen_before": "6k1/6p1/8/8/1b6/8/3NPP2/4K3 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Bxd2+: White draws 2.",
+      "choices": {},
+      "ops": [
+       "b4-d2"
+      ]
+     },
+     "moved": [
+      [
+       "b4",
+       "d2",
+       "black bishop"
+      ]
+     ],
+     "captured": [
+      [
+       "d2",
+       "white knight"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/8/8/8/3bPP2/4K3 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "b4",
+      "d2"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": true
+    }
+   ]
+  },
+  {
+   "key": "armed",
+   "title": "Armed",
+   "when": "the card goes face down.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of triggered P1 (before it), unchanged",
+     "view": "player",
+     "fen_before": "r5k1/6pp/8/8/8/8/5PPP/R4BK1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the card goes face down.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "r5k1/6pp/8/8/8/8/5PPP/R4BK1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a1",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of triggered P2 (before it), unchanged",
+     "view": "player",
+     "fen_before": "6k1/6p1/8/8/1b6/8/3NPP2/4K3 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "the card goes face down.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/8/1b6/8/3NPP2/4K3 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "b4",
+      "d2"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "triggered",
+   "use": "before"
+  },
+  {
+   "key": "rival",
+   "title": "Rival view",
+   "when": "the payout from the rival's side.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "replay of triggered P1",
+     "view": "rival",
+     "fen_before": "r5k1/6pp/8/8/8/8/5PPP/R4BK1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Rxa1: White draws 2.",
+      "choices": {},
+      "ops": [
+       "a8-a1"
+      ]
+     },
+     "moved": [
+      [
+       "a8",
+       "a1",
+       "black rook"
+      ]
+     ],
+     "captured": [
+      [
+       "a1",
+       "white rook"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/8/8/8/8/5PPP/r4BK1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a1",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "replay of triggered P2",
+     "view": "rival",
+     "fen_before": "6k1/6p1/8/8/1b6/8/3NPP2/4K3 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Bxd2+: White draws 2.",
+      "choices": {},
+      "ops": [
+       "b4-d2"
+      ]
+     },
+     "moved": [
+      [
+       "b4",
+       "d2",
+       "black bishop"
+      ]
+     ],
+     "captured": [
+      [
+       "d2",
+       "white knight"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/8/8/8/3bPP2/4K3 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "b4",
+      "d2"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": true
+    }
+   ],
+   "same_as": "triggered",
+   "use": "replay"
+  }
+ ]
+}

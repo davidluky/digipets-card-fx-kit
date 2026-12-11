@@ -1,0 +1,235 @@
+{
+ "card": "interchange",
+ "name_pt": "Intercâmbio",
+ "name_en": "Interchange",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "played",
+   "title": "Played",
+   "when": "the two pieces travel to each other's squares.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "pawns a3 and h6 trade (edges)",
+     "view": "player",
+     "fen_before": "1k6/1p6/7p/8/8/P7/6P1/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White trades pawns a3 and h6.",
+      "choices": {},
+      "ops": [
+       "a3<>h6"
+      ]
+     },
+     "moved": [
+      [
+       "a3",
+       "h6",
+       "white pawn"
+      ],
+      [
+       "h6",
+       "a3",
+       "black pawn"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "1k6/1p6/7P/8/8/p7/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "b8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "b8"
+      }
+     },
+     "focus_squares": [
+      "a3",
+      "h6"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "rooks d1 and f7 trade beside the black king",
+     "view": "player",
+     "fen_before": "6k1/5rpp/8/8/8/6P1/7K/3R4 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White trades rooks d1 and f7.",
+      "choices": {},
+      "ops": [
+       "d1<>f7"
+      ]
+     },
+     "moved": [
+      [
+       "d1",
+       "f7",
+       "white rook"
+      ],
+      [
+       "f7",
+       "d1",
+       "black rook"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/5Rpp/8/8/8/6P1/7K/3r4 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "h2",
+       "black": "g8"
+      },
+      "after": {
+       "white": "h2",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "d1",
+      "f7"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "rival",
+   "title": "Rival view",
+   "when": "the trade from the rival's side.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "replay of played P1",
+     "view": "rival",
+     "fen_before": "1k6/1p6/7p/8/8/P7/6P1/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White trades pawns a3 and h6.",
+      "choices": {},
+      "ops": [
+       "a3<>h6"
+      ]
+     },
+     "moved": [
+      [
+       "a3",
+       "h6",
+       "white pawn"
+      ],
+      [
+       "h6",
+       "a3",
+       "black pawn"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "1k6/1p6/7P/8/8/p7/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "b8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "b8"
+      }
+     },
+     "focus_squares": [
+      "a3",
+      "h6"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "replay of played P2",
+     "view": "rival",
+     "fen_before": "6k1/5rpp/8/8/8/6P1/7K/3R4 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White trades rooks d1 and f7.",
+      "choices": {},
+      "ops": [
+       "d1<>f7"
+      ]
+     },
+     "moved": [
+      [
+       "d1",
+       "f7",
+       "white rook"
+      ],
+      [
+       "f7",
+       "d1",
+       "black rook"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/5Rpp/8/8/8/6P1/7K/3r4 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "h2",
+       "black": "g8"
+      },
+      "after": {
+       "white": "h2",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "d1",
+      "f7"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "played",
+   "use": "replay"
+  }
+ ]
+}

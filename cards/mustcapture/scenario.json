@@ -1,0 +1,306 @@
+{
+ "card": "mustcapture",
+ "name_pt": "Tem que Comer",
+ "name_en": "Must Capture",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "played",
+   "title": "Played",
+   "when": "your move is made and the rival's capturers turn toward their prey.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "a2-a4 offers the pawn to b5",
+     "view": "player",
+     "fen_before": "6k1/6pp/8/1p6/8/8/P5PP/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays a2-a4 with the card.",
+      "choices": {},
+      "ops": [
+       "a2-a4"
+      ]
+     },
+     "moved": [
+      [
+       "a2",
+       "a4",
+       "white pawn"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/8/1p6/P7/8/6PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a2",
+      "a4"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "Nf3-g5 next to the black king",
+     "view": "player",
+     "fen_before": "8/6pp/7k/8/8/5N2/6P1/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays Nf3-g5 with the card; only the king can take.",
+      "choices": {},
+      "ops": [
+       "f3-g5"
+      ]
+     },
+     "moved": [
+      [
+       "f3",
+       "g5",
+       "white knight"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/6pp/7k/6N1/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "h6"
+      },
+      "after": {
+       "white": "g1",
+       "black": "h6"
+      }
+     },
+     "focus_squares": [
+      "f3",
+      "g5"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "forced",
+   "title": "Forced capture",
+   "when": "the rival captures.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "b5xa4",
+     "view": "player",
+     "fen_before": "6k1/6pp/8/1p6/P7/8/6PP/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black bxa4.",
+      "choices": {},
+      "ops": [
+       "b5-a4"
+      ]
+     },
+     "moved": [
+      [
+       "b5",
+       "a4",
+       "black pawn"
+      ]
+     ],
+     "captured": [
+      [
+       "a4",
+       "white pawn"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/8/8/p7/8/6PP/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a4",
+      "b5"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "Kxg5",
+     "view": "player",
+     "fen_before": "8/6pp/7k/6N1/8/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Kxg5.",
+      "choices": {},
+      "ops": [
+       "h6-g5"
+      ]
+     },
+     "moved": [
+      [
+       "h6",
+       "g5",
+       "black king"
+      ]
+     ],
+     "captured": [
+      [
+       "g5",
+       "white knight"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/6pp/8/6k1/8/8/6P1/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "h6"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g5"
+      }
+     },
+     "focus_squares": [
+      "g5",
+      "h6"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "expires",
+   "title": "Fades",
+   "when": "after the capture (or with none available) the marks fade.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of forced P1 (after it), unchanged",
+     "view": "player",
+     "fen_before": "6k1/6pp/8/8/p7/8/6PP/6K1 w - - 0 31",
+     "action": {
+      "by": "-",
+      "what": "after the capture (or with none available) the marks fade.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/8/8/p7/8/6PP/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a4",
+      "b5"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of forced P2 (after it), unchanged",
+     "view": "player",
+     "fen_before": "8/6pp/8/6k1/8/8/6P1/6K1 w - - 0 31",
+     "action": {
+      "by": "-",
+      "what": "after the capture (or with none available) the marks fade.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/6pp/8/6k1/8/8/6P1/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g5"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g5"
+      }
+     },
+     "focus_squares": [
+      "g5",
+      "h6"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "forced",
+   "use": "after"
+  }
+ ]
+}

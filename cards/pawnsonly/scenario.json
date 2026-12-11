@@ -1,0 +1,279 @@
+{
+ "card": "pawnsonly",
+ "name_pt": "Só Peões",
+ "name_en": "Pawns Only",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "played",
+   "title": "Played",
+   "when": "the rival's pieces other than pawns are held back.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "officers on the back rank",
+     "view": "player",
+     "fen_before": "rn1q2k1/p5pp/8/8/8/8/PP4P1/R2Q2K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays Pawns Only.",
+      "choices": {},
+      "ops": []
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "rn1q2k1/p5pp/8/8/8/8/PP4P1/R2Q2K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a8",
+      "b8",
+      "d8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "officers around the black king",
+     "view": "player",
+     "fen_before": "2b1k3/3ppp2/5n2/8/8/8/4PP2/3RK3 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays Pawns Only.",
+      "choices": {},
+      "ops": []
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "2b1k3/3ppp2/5n2/8/8/8/4PP2/3RK3 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "e8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "e8"
+      }
+     },
+     "focus_squares": [
+      "c8",
+      "f6"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "forced",
+   "title": "Pawn move",
+   "when": "the rival moves a pawn while his officers wait.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "a7-a5 on the edge",
+     "view": "player",
+     "fen_before": "rn1q2k1/p5pp/8/8/8/8/PP4P1/R2Q2K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black a7-a5.",
+      "choices": {},
+      "ops": [
+       "a7-a5"
+      ]
+     },
+     "moved": [
+      [
+       "a7",
+       "a5",
+       "black pawn"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "rn1q2k1/6pp/8/p7/8/8/PP4P1/R2Q2K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a5",
+      "a7"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "f7-f5 next to the king",
+     "view": "player",
+     "fen_before": "2b1k3/3ppp2/5n2/8/8/8/4PP2/3RK3 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black f7-f5.",
+      "choices": {},
+      "ops": [
+       "f7-f5"
+      ]
+     },
+     "moved": [
+      [
+       "f7",
+       "f5",
+       "black pawn"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "2b1k3/3pp3/5n2/5p2/8/8/4PP2/3RK3 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "e8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "e8"
+      }
+     },
+     "focus_squares": [
+      "f5",
+      "f7"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "expires",
+   "title": "Released",
+   "when": "the officers are free again.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of forced P1 (after it), unchanged",
+     "view": "player",
+     "fen_before": "rn1q2k1/6pp/8/p7/8/8/PP4P1/R2Q2K1 w - - 0 31",
+     "action": {
+      "by": "-",
+      "what": "the officers are free again.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "rn1q2k1/6pp/8/p7/8/8/PP4P1/R2Q2K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a5",
+      "a7"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of forced P2 (after it), unchanged",
+     "view": "player",
+     "fen_before": "2b1k3/3pp3/5n2/5p2/8/8/4PP2/3RK3 w - - 0 31",
+     "action": {
+      "by": "-",
+      "what": "the officers are free again.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "2b1k3/3pp3/5n2/5p2/8/8/4PP2/3RK3 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "e8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "e8"
+      }
+     },
+     "focus_squares": [
+      "f5",
+      "f7"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "forced",
+   "use": "after"
+  }
+ ]
+}

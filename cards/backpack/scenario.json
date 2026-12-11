@@ -1,0 +1,292 @@
+{
+ "card": "backpack",
+ "name_pt": "Mochila",
+ "name_en": "Backpack",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "captured",
+   "title": "Captured",
+   "when": "the piece is captured and its card goes to the rival.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "Ra8xa5 takes the backpack knight",
+     "view": "player",
+     "fen_before": "r5k1/6p1/8/N7/8/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Rxa5; the stored card goes to Black.",
+      "choices": {},
+      "ops": [
+       "a8-a5"
+      ]
+     },
+     "moved": [
+      [
+       "a8",
+       "a5",
+       "black rook"
+      ]
+     ],
+     "captured": [
+      [
+       "a5",
+       "white knight"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/r7/8/8/6P1/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a5",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "Qb5xe2+ takes the backpack bishop beside the king",
+     "view": "player",
+     "fen_before": "6k1/6p1/8/1q6/8/8/3PBP2/4K3 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Qxe2+; the stored card goes to Black.",
+      "choices": {},
+      "ops": [
+       "b5-e2"
+      ]
+     },
+     "moved": [
+      [
+       "b5",
+       "e2",
+       "black queen"
+      ]
+     ],
+     "captured": [
+      [
+       "e2",
+       "white bishop"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/8/8/8/3PqP2/4K3 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "b5",
+      "e2"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": true
+    }
+   ]
+  },
+  {
+   "key": "packed",
+   "title": "Packed",
+   "when": "a card of your hand goes into the piece's backpack.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of captured P1 (before it), unchanged",
+     "view": "player",
+     "fen_before": "r5k1/6p1/8/N7/8/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "a card of your hand goes into the piece's backpack.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "r5k1/6p1/8/N7/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a5",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of captured P2 (before it), unchanged",
+     "view": "player",
+     "fen_before": "6k1/6p1/8/1q6/8/8/3PBP2/4K3 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "a card of your hand goes into the piece's backpack.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/1q6/8/8/3PBP2/4K3 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "b5",
+      "e2"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "captured",
+   "use": "before"
+  },
+  {
+   "key": "unpacked",
+   "title": "Played from the pack",
+   "when": "you play the stored card out of the backpack.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of captured P1 (before it), unchanged",
+     "view": "player",
+     "fen_before": "r5k1/6p1/8/N7/8/8/6P1/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "you play the stored card out of the backpack.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "r5k1/6p1/8/N7/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a5",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of captured P2 (before it), unchanged",
+     "view": "player",
+     "fen_before": "6k1/6p1/8/1q6/8/8/3PBP2/4K3 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "you play the stored card out of the backpack.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/1q6/8/8/3PBP2/4K3 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "b5",
+      "e2"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "captured",
+   "use": "before"
+  }
+ ]
+}

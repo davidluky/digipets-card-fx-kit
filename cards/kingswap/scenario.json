@@ -1,0 +1,237 @@
+{
+ "card": "kingswap",
+ "name_pt": "Troca de Reis",
+ "name_en": "King Swap",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "played",
+   "title": "Played",
+   "when": "the kings trade squares.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "kings in opposite corners",
+     "view": "player",
+     "fen_before": "k7/pp6/8/3b4/8/8/6PP/2B4K w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White swaps the kings h1 and a8.",
+      "choices": {},
+      "ops": [
+       "h1<>a8"
+      ]
+     },
+     "moved": [
+      [
+       "h1",
+       "a8",
+       "white king"
+      ],
+      [
+       "a8",
+       "h1",
+       "black king"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "K7/pp6/8/3b4/8/8/6PP/2B4k b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "h1",
+       "black": "a8"
+      },
+      "after": {
+       "white": "a8",
+       "black": "h1"
+      }
+     },
+     "focus_squares": [
+      "a8",
+      "h1"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "kings on e1 and e8 inside full back ranks; castling lost",
+     "view": "player",
+     "fen_before": "rnb1kbnr/pppppppp/8/8/8/8/PPPPPPPP/RNB1KBNR w KQkq - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White swaps the kings e1 and e8; both sides lose castling.",
+      "choices": {},
+      "ops": [
+       "e1<>e8"
+      ]
+     },
+     "moved": [
+      [
+       "e1",
+       "e8",
+       "white king"
+      ],
+      [
+       "e8",
+       "e1",
+       "black king"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "rnb1Kbnr/pppppppp/8/8/8/8/PPPPPPPP/RNB1kBNR b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "e8"
+      },
+      "after": {
+       "white": "e8",
+       "black": "e1"
+      }
+     },
+     "focus_squares": [
+      "e1",
+      "e8"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "rival",
+   "title": "Rival view",
+   "when": "the swap from the rival's side.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "replay of played P1",
+     "view": "rival",
+     "fen_before": "k7/pp6/8/3b4/8/8/6PP/2B4K w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White swaps the kings h1 and a8.",
+      "choices": {},
+      "ops": [
+       "h1<>a8"
+      ]
+     },
+     "moved": [
+      [
+       "h1",
+       "a8",
+       "white king"
+      ],
+      [
+       "a8",
+       "h1",
+       "black king"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "K7/pp6/8/3b4/8/8/6PP/2B4k b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "h1",
+       "black": "a8"
+      },
+      "after": {
+       "white": "a8",
+       "black": "h1"
+      }
+     },
+     "focus_squares": [
+      "a8",
+      "h1"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "replay of played P2",
+     "view": "rival",
+     "fen_before": "rnb1kbnr/pppppppp/8/8/8/8/PPPPPPPP/RNB1KBNR w KQkq - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White swaps the kings e1 and e8; both sides lose castling.",
+      "choices": {},
+      "ops": [
+       "e1<>e8"
+      ]
+     },
+     "moved": [
+      [
+       "e1",
+       "e8",
+       "white king"
+      ],
+      [
+       "e8",
+       "e1",
+       "black king"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "rnb1Kbnr/pppppppp/8/8/8/8/PPPPPPPP/RNB1kBNR b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "e8"
+      },
+      "after": {
+       "white": "e8",
+       "black": "e1"
+      }
+     },
+     "focus_squares": [
+      "e1",
+      "e8"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "played",
+   "use": "replay"
+  }
+ ]
+}

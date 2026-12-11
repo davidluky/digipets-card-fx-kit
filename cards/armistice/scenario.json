@@ -1,0 +1,278 @@
+{
+ "card": "armistice",
+ "name_pt": "Armistício",
+ "name_en": "Armistice",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "played",
+   "title": "Played",
+   "when": "both armies lower their weapons.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "rook a8 faces the a5 knight",
+     "view": "player",
+     "fen_before": "r5k1/6pp/8/N7/8/8/6PP/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays Armistice.",
+      "choices": {},
+      "ops": []
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "r5k1/6pp/8/N7/8/8/6PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a5",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "knight d6 next to the black king",
+     "view": "player",
+     "fen_before": "8/pp2k3/3N4/8/8/8/6PP/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays Armistice.",
+      "choices": {},
+      "ops": []
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/pp2k3/3N4/8/8/8/6PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "e7"
+      },
+      "after": {
+       "white": "g1",
+       "black": "e7"
+      }
+     },
+     "focus_squares": [
+      "d6",
+      "e7"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "active",
+   "title": "Truce held (rival view)",
+   "when": "the rival moves without capturing.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "Ra8-a6 instead of taking a5",
+     "view": "rival",
+     "fen_before": "r5k1/6pp/8/N7/8/8/6PP/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Ra8-a6.",
+      "choices": {},
+      "ops": [
+       "a8-a6"
+      ]
+     },
+     "moved": [
+      [
+       "a8",
+       "a6",
+       "black rook"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/r7/N7/8/8/6PP/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a6",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "Ke7-e6 instead of taking d6",
+     "view": "rival",
+     "fen_before": "8/pp2k3/3N4/8/8/8/6PP/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Ke7-e6.",
+      "choices": {},
+      "ops": [
+       "e7-e6"
+      ]
+     },
+     "moved": [
+      [
+       "e7",
+       "e6",
+       "black king"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/pp6/3Nk3/8/8/8/6PP/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "e7"
+      },
+      "after": {
+       "white": "g1",
+       "black": "e6"
+      }
+     },
+     "focus_squares": [
+      "e6",
+      "e7"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "ends",
+   "title": "Truce ends",
+   "when": "your next turn starts and the truce lifts.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of active P1 (after it), unchanged",
+     "view": "player",
+     "fen_before": "6k1/6pp/r7/N7/8/8/6PP/6K1 w - - 0 31",
+     "action": {
+      "by": "-",
+      "what": "your next turn starts and the truce lifts.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/r7/N7/8/8/6PP/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a6",
+      "a8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of active P2 (after it), unchanged",
+     "view": "player",
+     "fen_before": "8/pp6/3Nk3/8/8/8/6PP/6K1 w - - 0 31",
+     "action": {
+      "by": "-",
+      "what": "your next turn starts and the truce lifts.",
+      "choices": {},
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/pp6/3Nk3/8/8/8/6PP/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "e6"
+      },
+      "after": {
+       "white": "g1",
+       "black": "e6"
+      }
+     },
+     "focus_squares": [
+      "e6",
+      "e7"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "active",
+   "use": "after"
+  }
+ ]
+}

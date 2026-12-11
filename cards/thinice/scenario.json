@@ -1,0 +1,372 @@
+{
+ "card": "thinice",
+ "name_pt": "Gelo Fino",
+ "name_en": "Thin Ice",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "placed",
+   "title": "Placed",
+   "when": "your move is made and frost spreads over the chosen square.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "ice on h5 at the edge",
+     "view": "player",
+     "fen_before": "1k5r/pp6/8/8/8/8/P5PP/6K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays a2-a3 and freezes h5.",
+      "choices": {
+       "ice": "h5"
+      },
+      "ops": [
+       "a2-a3"
+      ]
+     },
+     "moved": [
+      [
+       "a2",
+       "a3",
+       "white pawn"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "1k5r/pp6/8/8/8/P7/6PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "b8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "b8"
+      }
+     },
+     "focus_squares": [
+      "a2",
+      "a3",
+      "h5"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "ice on d7 next to the black king",
+     "view": "player",
+     "fen_before": "4k3/p4p2/8/8/8/8/4P1P1/3R2K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White plays e2-e4 and freezes d7.",
+      "choices": {
+       "ice": "d7"
+      },
+      "ops": [
+       "e2-e4"
+      ]
+     },
+     "moved": [
+      [
+       "e2",
+       "e4",
+       "white pawn"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "4k3/p4p2/8/8/4P3/8/6P1/3R2K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "e8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "e8"
+      }
+     },
+     "focus_squares": [
+      "d7",
+      "e2",
+      "e4"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "slide",
+   "title": "Slide",
+   "when": "a piece lands on the ice and skids one more square.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "black rook lands on h5 and slides to h4",
+     "view": "player",
+     "fen_before": "1k5r/pp6/8/8/8/1P6/5PP1/6K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Rh8-h5 lands on the ice and slides to h4.",
+      "choices": {
+       "ice": "h5"
+      },
+      "ops": [
+       "h8-h5",
+       "h5-h4"
+      ]
+     },
+     "moved": [
+      [
+       "h8",
+       "h5",
+       "black rook"
+      ],
+      [
+       "h5",
+       "h4",
+       "black rook"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "1k6/pp6/8/8/7r/1P6/5PP1/6K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "b8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "b8"
+      }
+     },
+     "focus_squares": [
+      "h4",
+      "h5",
+      "h8"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "white rook lands on d5 and slides to d6, beside the black king",
+     "view": "player",
+     "fen_before": "8/4k3/p6p/1p6/8/8/6PP/3R2K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White Rd1-d5 lands on the ice and slides to d6.",
+      "choices": {
+       "ice": "d5"
+      },
+      "ops": [
+       "d1-d5",
+       "d5-d6"
+      ]
+     },
+     "moved": [
+      [
+       "d1",
+       "d5",
+       "white rook"
+      ],
+      [
+       "d5",
+       "d6",
+       "white rook"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/4k3/p2R3p/1p6/8/8/6PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "e7"
+      },
+      "after": {
+       "white": "g1",
+       "black": "e7"
+      }
+     },
+     "focus_squares": [
+      "d1",
+      "d5",
+      "d6"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P3",
+     "label": "next square blocked: the rook stops on the ice",
+     "view": "player",
+     "fen_before": "8/7p/3nk3/8/8/8/6P1/3R2K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White Rd1-d5 lands on the ice; d6 is occupied, no slide.",
+      "choices": {
+       "ice": "d5"
+      },
+      "ops": [
+       "d1-d5"
+      ]
+     },
+     "moved": [
+      [
+       "d1",
+       "d5",
+       "white rook"
+      ]
+     ],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "8/7p/3nk3/3R4/8/8/6P1/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "e6"
+      },
+      "after": {
+       "white": "g1",
+       "black": "e6"
+      }
+     },
+     "focus_squares": [
+      "d1",
+      "d5"
+     ],
+     "tags": [
+      "edge",
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "melts",
+   "title": "Melts",
+   "when": "the ice cracks and melts (after a slide or when time runs out).",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "board of placed P1 (after it), unchanged",
+     "view": "player",
+     "fen_before": "1k5r/pp6/8/8/8/P7/6PP/6K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "The unused ice melts.",
+      "choices": {
+       "ice": "h5"
+      },
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "1k5r/pp6/8/8/8/P7/6PP/6K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "b8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "b8"
+      }
+     },
+     "focus_squares": [
+      "a2",
+      "a3",
+      "h5"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "board of placed P2 (after it), unchanged",
+     "view": "player",
+     "fen_before": "4k3/p4p2/8/8/4P3/8/6P1/3R2K1 b - - 0 30",
+     "action": {
+      "by": "-",
+      "what": "The unused ice melts.",
+      "choices": {
+       "ice": "d7"
+      },
+      "ops": [],
+      "board_unchanged": true
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "4k3/p4p2/8/8/4P3/8/6P1/3R2K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "e8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "e8"
+      }
+     },
+     "focus_squares": [
+      "d7",
+      "e2",
+      "e4"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ],
+   "same_as": "placed",
+   "use": "after"
+  }
+ ]
+}

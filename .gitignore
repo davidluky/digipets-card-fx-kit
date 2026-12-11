@@ -1,0 +1,9 @@
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+*.iml
+# generated from cards/<id>/art/ by tool/sync_art.dart (tool/check.dart runs it)
+workbench/assets/fx/

@@ -1,0 +1,336 @@
+{
+ "card": "vault",
+ "name_pt": "Cofre",
+ "name_en": "Vault",
+ "owner": "white",
+ "board": "standard 8x8, White at the bottom in the player view",
+ "notes": "",
+ "ops_legend": {
+  "e2-e4": "the piece on e2 goes to e4 (capturing whatever stands there)",
+  "xd5": "the piece on d5 leaves the board",
+  "+Qe5 / +qe5": "a white (upper case) or black (lower case) piece appears on e5",
+  "=Qh3": "the piece on h3 becomes that piece (upper case white, lower case black)",
+  "a1<>h8": "the pieces on a1 and h8 trade squares",
+  "rot:a3": "the 2 by 2 square whose lower-left corner (White's view) is a3 turns one square clockwise",
+  "gale:4:right[:c4]": "every non-king piece on rank 4 slides one square to White's right (left: to White's left); the last one leaves the board; listed squares stay put",
+  "mirror": "each white piece (not the king) trades squares with the black piece (not the king) on the square symmetric about the centre",
+  "note": "ops run in order; the effect must show the result, not the notation"
+ },
+ "moments": [
+  {
+   "key": "equipped",
+   "title": "Equipped",
+   "when": "the rook becomes a vault.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "vault on the a1 rook in the corner",
+     "view": "player",
+     "fen_before": "6k1/6pp/8/8/8/8/PP4P1/R5K1 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White equips the a1 rook.",
+      "choices": {
+       "rook": "a1"
+      },
+      "ops": []
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/8/8/8/8/PP4P1/R5K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a1"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "vault on the e2 rook beside the king",
+     "view": "player",
+     "fen_before": "6k1/6p1/8/8/8/8/3PRP2/4K3 w - - 0 30",
+     "action": {
+      "by": "white",
+      "what": "White equips the e2 rook.",
+      "choices": {
+       "rook": "e2"
+      },
+      "ops": []
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/8/8/8/3PRP2/4K3 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "e2"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "protected",
+   "title": "Protected",
+   "when": "an enemy blast card goes off around the rook (for example this kit's Time Bomb): the rook stays.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "enemy Time Bomb on b2: a2, c2, c3 go, the a1 rook stays",
+     "view": "player",
+     "fen_before": "6k1/6pp/8/8/8/2n5/P1P3P1/R5K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black's bomb on b2 goes off.",
+      "choices": {},
+      "ops": [
+       "xa2",
+       "xc2",
+       "xc3"
+      ]
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [
+      [
+       "a2",
+       "white pawn",
+       "leaves the board"
+      ],
+      [
+       "c2",
+       "white pawn",
+       "leaves the board"
+      ],
+      [
+       "c3",
+       "black knight",
+       "leaves the board"
+      ]
+     ],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6pp/8/8/8/8/6P1/R5K1 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a1",
+      "a2",
+      "a3",
+      "b1",
+      "b2",
+      "b3",
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "enemy Time Bomb on d3: d2, c2, e4 go, the e2 rook stays",
+     "view": "player",
+     "fen_before": "6k1/6p1/8/8/4n3/8/2PPR1P1/4K3 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black's bomb on d3 goes off.",
+      "choices": {},
+      "ops": [
+       "xd2",
+       "xc2",
+       "xe4"
+      ]
+     },
+     "moved": [],
+     "captured": [],
+     "removed": [
+      [
+       "d2",
+       "white pawn",
+       "leaves the board"
+      ],
+      [
+       "c2",
+       "white pawn",
+       "leaves the board"
+      ],
+      [
+       "e4",
+       "black knight",
+       "leaves the board"
+      ]
+     ],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/8/8/8/4R1P1/4K3 b - - 0 30",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "c2",
+      "d2",
+      "d3",
+      "e2",
+      "e4"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": false
+    }
+   ]
+  },
+  {
+   "key": "broken",
+   "title": "Taken by a move",
+   "when": "an ordinary capture takes the rook and the vault.",
+   "positions": [
+    {
+     "id": "P1",
+     "label": "bishop takes a1",
+     "view": "player",
+     "fen_before": "6k1/5pp1/5b2/8/8/8/5PPP/R5K1 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Bxa1.",
+      "choices": {},
+      "ops": [
+       "f6-a1"
+      ]
+     },
+     "moved": [
+      [
+       "f6",
+       "a1",
+       "black bishop"
+      ]
+     ],
+     "captured": [
+      [
+       "a1",
+       "white rook"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/5pp1/8/8/8/8/5PPP/b5K1 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "g1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "g1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "a1",
+      "f6"
+     ],
+     "tags": [
+      "edge"
+     ],
+     "side_to_move_in_check_after": false
+    },
+    {
+     "id": "P2",
+     "label": "queen takes e2 with check",
+     "view": "player",
+     "fen_before": "6k1/4q1p1/8/8/8/8/3PRP2/4K3 b - - 0 30",
+     "action": {
+      "by": "black",
+      "what": "Black Qxe2+.",
+      "choices": {},
+      "ops": [
+       "e7-e2"
+      ]
+     },
+     "moved": [
+      [
+       "e7",
+       "e2",
+       "black queen"
+      ]
+     ],
+     "captured": [
+      [
+       "e2",
+       "white rook"
+      ]
+     ],
+     "removed": [],
+     "placed": [],
+     "changed": [],
+     "fen_after": "6k1/6p1/8/8/8/8/3PqP2/4K3 w - - 0 31",
+     "kings": {
+      "before": {
+       "white": "e1",
+       "black": "g8"
+      },
+      "after": {
+       "white": "e1",
+       "black": "g8"
+      }
+     },
+     "focus_squares": [
+      "e2",
+      "e7"
+     ],
+     "tags": [
+      "king_adjacent"
+     ],
+     "side_to_move_in_check_after": true
+    }
+   ]
+  }
+ ]
+}

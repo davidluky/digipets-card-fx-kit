@@ -1,0 +1,9 @@
+linter:
+  rules:
+    - avoid_print
+    - prefer_const_constructors
+    - unawaited_futures
+
+analyzer:
+  exclude:
+    - build/**
