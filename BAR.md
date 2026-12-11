@@ -53,6 +53,11 @@ Length is not the bar: 900 ms to 5000 ms are all excellent.
 
 ## 2. Signatures: optional, chosen by the story, numbers from the references
 
+Optional means optional. Not every effect needs a camera push-in or a held
+slow beat: several of the game's best effects have neither. Use one only when
+your card's story asks for it; an effect that reads clearly on the whole board
+at normal speed is just as good.
+
 | ingredient | shown best by | number |
 |---|---|---|
 | camera push-in toward the action | slipper, lance, lightning | 1.15x / 1.12x / 1.12x; in ~600 ms, out 440-1000 ms. Rule: every actor of the beat stays on screen while pushed in |
