@@ -8,8 +8,8 @@ Reference props drawn by us in the game's style (thick dark outline, flat cel sh
 - anchor: centre of the peel, on the floor of the target square
 - redraw by the volunteer: nothing
 
-## `skid_marks.png` (512 x 159 px)
-- what: two curved skid marks (1 x 0.3)
+## `skid_marks.png` (512 x 158 px)
+- what: two curved skid streaks with small dust ticks (1 x 0.3; redrawn 11/12, lighter; r1 kept as skid_marks_r1.png)
 - size on the board: longest side 1.0 squares
 - anchor: centre of the marks, from the peel square toward the piece's origin
 - redraw by the volunteer: nothing
@@ -19,5 +19,8 @@ Reference props drawn by us in the game's style (thick dark outline, flat cel sh
 - size on the board: longest side 0.8 squares
 - anchor: feet at the board edge next to the target file; arm raised
 - redraw by the volunteer: nothing
+
+
+Not drawn: none
 
 `sheet.png`: the props at 96 px per square (top) and at 44 px per square (bottom), each on a cream and on a green square, followed by two props of the game for scale.

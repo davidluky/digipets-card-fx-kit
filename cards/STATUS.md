@@ -6,14 +6,14 @@ them (you may start the storyboard and the motion with placeholder shapes).
 
 | id | Portuguese name | English name | status | art |
 |---|---|---|---|---|
-| `sandstorm` | Tempestade de Areia | Sandstorm | open | coming |
-| `riposte` | Revide | Riposte | open | coming |
-| `gale` | Ventania | Gale | open | coming |
-| `thinice` | Gelo Fino | Thin Ice | open | coming |
-| `tollgate` | Pedágio | Toll Gate | open | coming |
-| `pickpocket` | Punga | Pickpocket | open | coming |
-| `vault` | Cofre | Vault | open | coming |
-| `pawnsonly` | Só Peões | Pawns Only | open | coming |
+| `sandstorm` | Tempestade de Areia | Sandstorm | open | ready |
+| `riposte` | Revide | Riposte | open | ready |
+| `gale` | Ventania | Gale | open | ready |
+| `thinice` | Gelo Fino | Thin Ice | open | ready |
+| `tollgate` | Pedágio | Toll Gate | open | ready |
+| `pickpocket` | Punga | Pickpocket | open | ready |
+| `vault` | Cofre | Vault | open | ready |
+| `pawnsonly` | Só Peões | Pawns Only | open | ready |
 | `barter` | Escambo | Barter | open | coming |
 | `deadbolt` | Ferrolho | Deadbolt | open | coming |
 | `cardecho` | Eco de Carta | Card Echo | open | coming |
