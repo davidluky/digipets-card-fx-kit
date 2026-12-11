@@ -14,14 +14,14 @@ them (you may start the storyboard and the motion with placeholder shapes).
 | `pickpocket` | Punga | Pickpocket | open | ready |
 | `vault` | Cofre | Vault | open | ready |
 | `pawnsonly` | Só Peões | Pawns Only | open | ready |
-| `barter` | Escambo | Barter | open | coming |
-| `deadbolt` | Ferrolho | Deadbolt | open | coming |
-| `cardecho` | Eco de Carta | Card Echo | open | coming |
-| `armistice` | Armistício | Armistice | open | coming |
-| `brokenmirror` | Espelho Partido | Broken Mirror | open | coming |
-| `rebound` | Rebote | Rebound | open | coming |
-| `mustcapture` | Tem que Comer | Must Capture | open | coming |
-| `skewer` | Espeto | Skewer | open | coming |
+| `barter` | Escambo | Barter | open | ready |
+| `deadbolt` | Ferrolho | Deadbolt | open | ready |
+| `cardecho` | Eco de Carta | Card Echo | open | ready |
+| `armistice` | Armistício | Armistice | open | ready |
+| `brokenmirror` | Espelho Partido | Broken Mirror | open | ready |
+| `rebound` | Rebote | Rebound | open | ready |
+| `mustcapture` | Tem que Comer | Must Capture | open | ready |
+| `skewer` | Espeto | Skewer | open | ready |
 | `nap` | Soneca | Nap | open | coming |
 | `heiress` | A Herdeira | The Heiress | open | coming |
 | `dribble` | Drible | Dribble | open | coming |
