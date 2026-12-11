@@ -22,15 +22,15 @@ them (you may start the storyboard and the motion with placeholder shapes).
 | `rebound` | Rebote | Rebound | open | ready |
 | `mustcapture` | Tem que Comer | Must Capture | open | ready |
 | `skewer` | Espeto | Skewer | open | ready |
-| `nap` | Soneca | Nap | open | coming |
-| `heiress` | A Herdeira | The Heiress | open | coming |
-| `dribble` | Drible | Dribble | open | coming |
+| `nap` | Soneca | Nap | open | ready |
+| `heiress` | A Herdeira | The Heiress | open | ready |
+| `dribble` | Drible | Dribble | open | ready |
 | `bananapeel` | Casca de Banana | Banana Peel | open | ready |
-| `taunt` | Provocação | Taunt | open | coming |
-| `shortfuse` | Pavio Curto | Short Fuse | open | coming |
-| `yellowcard` | Cartão Amarelo | Yellow Card | open | coming |
-| `parrot` | Papagaio | Parrot | open | coming |
-| `backpack` | Mochila | Backpack | open | coming |
+| `taunt` | Provocação | Taunt | open | ready |
+| `shortfuse` | Pavio Curto | Short Fuse | open | ready |
+| `yellowcard` | Cartão Amarelo | Yellow Card | open | ready |
+| `parrot` | Papagaio | Parrot | open | ready |
+| `backpack` | Mochila | Backpack | open | ready |
 | `interchange` | Intercâmbio | Interchange | open | coming |
 | `eyeforeye` | Olho por Olho | Eye for an Eye | open | coming |
 | `headbutt` | Cabeçada | Headbutt | open | coming |
