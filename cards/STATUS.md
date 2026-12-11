@@ -31,15 +31,15 @@ them (you may start the storyboard and the motion with placeholder shapes).
 | `yellowcard` | Cartão Amarelo | Yellow Card | open | ready |
 | `parrot` | Papagaio | Parrot | open | ready |
 | `backpack` | Mochila | Backpack | open | ready |
-| `interchange` | Intercâmbio | Interchange | open | coming |
-| `eyeforeye` | Olho por Olho | Eye for an Eye | open | coming |
-| `headbutt` | Cabeçada | Headbutt | open | coming |
-| `guarddog` | Cão Bravo | Guard Dog | open | coming |
-| `handswap` | Troca de Mãos | Hand Swap | open | coming |
-| `barricade` | Barricada | Barricade | open | coming |
+| `interchange` | Intercâmbio | Interchange | open | ready |
+| `eyeforeye` | Olho por Olho | Eye for an Eye | open | ready |
+| `headbutt` | Cabeçada | Headbutt | open | ready |
+| `guarddog` | Cão Bravo | Guard Dog | open | ready |
+| `handswap` | Troca de Mãos | Hand Swap | open | ready |
+| `barricade` | Barricada | Barricade | open | ready |
 | `timebomb` | Bomba-Relógio | Time Bomb | open | ready |
-| `kingswap` | Troca de Reis | King Swap | open | coming |
-| `gag` | Mordaça | Gag | open | coming |
+| `kingswap` | Troca de Reis | King Swap | open | ready |
+| `gag` | Mordaça | Gag | open | ready |
 | `spypawn` | Peão Espião | Spy Pawn | open | coming |
 | `wager` | Aposta | Wager | open | coming |
 | `insurance` | Seguro | Insurance | open | coming |
