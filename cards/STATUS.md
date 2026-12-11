@@ -40,12 +40,12 @@ them (you may start the storyboard and the motion with placeholder shapes).
 | `timebomb` | Bomba-Relógio | Time Bomb | open | ready |
 | `kingswap` | Troca de Reis | King Swap | open | ready |
 | `gag` | Mordaça | Gag | open | ready |
-| `spypawn` | Peão Espião | Spy Pawn | open | coming |
-| `wager` | Aposta | Wager | open | coming |
-| `insurance` | Seguro | Insurance | open | coming |
+| `spypawn` | Peão Espião | Spy Pawn | open | ready |
+| `wager` | Aposta | Wager | open | ready |
+| `insurance` | Seguro | Insurance | open | ready |
 | `helicopter` | Helicóptero | Helicopter | open | ready |
-| `trophy` | Troféu | Trophy | open | coming |
-| `tar` | Piche | Tar | open | coming |
-| `anchor` | Âncora | Anchor | open | coming |
-| `splitqueen` | Divide a Rainha | Split Queen | open | coming |
+| `trophy` | Troféu | Trophy | open | ready |
+| `tar` | Piche | Tar | open | ready |
+| `anchor` | Âncora | Anchor | open | ready |
+| `splitqueen` | Divide a Rainha | Split Queen | open | ready |
 | `smoke` | Granada de Fumaça | Smoke Grenade | open | ready |
